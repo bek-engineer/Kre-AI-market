@@ -53,13 +53,13 @@ export default function Footer() {
           <Stack spacing={1.5} sx={{ alignItems: { md: "flex-end" } }}>
             <Typography variant="body1">{t("footer.stack")}</Typography>
             <Link
-              href="https://github.com/Edwardd-stack/Kre-AI-market"
+              href="https://github.com/bek-engineer/Kre-AI-market"
               target="_blank"
               rel="noopener"
               underline="none"
               sx={{ display: "inline-flex", alignItems: "center", gap: 1, color: "#fff", fontWeight: 600, "&:hover": { color: "secondary.main" } }}
             >
-              <GitHubIcon fontSize="small" /> Edwardd-stack/Kre-AI-market
+              <GitHubIcon fontSize="small" /> bek-engineer/Kre-AI-market
             </Link>
           </Stack>
         </Stack>

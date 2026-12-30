@@ -171,6 +171,6 @@ yarn dev          # http://localhost:5177
 
 <div align="center">
 
-Made by **[Edwardd-stack](https://github.com/Edwardd-stack)** · 2026
+Made by **[bek-engineer](https://github.com/bek-engineer)** · 2026
 
 </div>
